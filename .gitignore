@@ -1,0 +1,29 @@
+# Visual Studio state and compiled outputs
+.vs/
+x64/
+Debug/
+Release/
+*.vcxproj.user
+*.suo
+*.obj
+*.o
+*.exe
+*.pdb
+*.ilk
+*.ipch
+/UCSP Solve/ucsp
+
+# Local editor and Python files
+.~lock.*#
+~$*
+__pycache__/
+*.py[cod]
+
+# Fresh runs written beside the archived result folders
+/results/results.csv
+/results/convergence.csv
+/results/inst*_seed*.csv
+
+# Local copies of cited papers
+/2024 - Exact and heuristic methods for a university course scheduling problem.pdf
+/2026 - A hyper-heuristic algorithm based on genetic and greedy strategy for university course scheduling problem.pdf

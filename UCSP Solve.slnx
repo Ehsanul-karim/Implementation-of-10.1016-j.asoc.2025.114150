@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="UCSP Solve/UCSP Solve.vcxproj" Id="41fe82b2-1289-448d-b7d5-72b3142f2877" />
+</Solution>
